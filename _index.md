@@ -1,7 +1,7 @@
 ---
 title: "Wiki Hub"
 summary: "llm-wiki hub: registry of topic wikis with general, reusable knowledge."
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 # Wiki Hub
@@ -13,8 +13,7 @@ inside `topics/<slug>/`, registered in [wikis.json](wikis.json).
 
 | Wiki | Description | Sources | Articles | Last Updated |
 |------|-------------|---------|----------|--------------|
-
-_No topic wikis yet. Create one with `/wiki init <topic>`._
+| [Sesiones enfocadas](topics/sesiones-enfocadas/_index.md) | El método de trabajar con agentes por sesiones: un objetivo por sesión con el contexto justo, revisión gradual y cosecha del conocimiento para poder desechar la sesión | 0 | 0 | 2026-12-08 |
 
 ## Recent Activity
 

@@ -1,7 +1,8 @@
 {
   "default": "<HUB>",
   "wikis": {
-    "hub": { "path": "<HUB>", "description": "llm-wiki hub: general knowledge, reusable across projects" }
+    "hub": {"path": "<HUB>", "description": "llm-wiki hub: general knowledge, reusable across projects"},
+    "sesiones-enfocadas": {"path": "topics/sesiones-enfocadas", "description": "El método de trabajar con agentes por sesiones: un objetivo por sesión con el contexto justo, revisión gradual y cosecha del conocimiento para poder desechar la sesión", "status": "active"}
   },
   "local_wikis": []
 }
