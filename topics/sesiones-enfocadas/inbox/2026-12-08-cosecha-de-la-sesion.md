@@ -34,33 +34,7 @@ Destino: tema de integración.
 
 ## 4. Pruebas con OpenSpec 1.17.0
 
-Destino: tema `openspec`. Condiciones: OpenSpec 1.17.0 instalado sin scripts, perfil `custom` con las seis skills, entrega `skills`, Claude Code 2.1.339 con claude-sonnet-5-5, una ejecución por caso. Indicio, no medida.
-
-- El texto de `openspec-continue-change` no tiene parámetro de intención ni paso que la pida; solo la regla «If context is unclear, ask the user before creating». [C]
-- `openspec instructions proposal --json` no trae la intención: su campo `description` es la descripción del artefacto. [C]
-- `openspec-new-change` sí la pide («If no clear input provided, ask what they want to build»), crea el cambio y se para sin escribir artefactos. [C]
-
-| Invocación | `config.yaml` | Resultado |
-|---|---|---|
-| `/openspec-continue-change add-max-length` | solo el schema | No preguntó: dedujo la intención del nombre y del código, y añadió por su cuenta un `RangeError`. [C] |
-| `/openspec-continue-change mejoras-slugify` | solo el schema | Preguntó qué mejoras y no escribió nada. [C] |
-| `/openspec-continue-change add-max-length` | con la regla | Preguntó para qué es el cambio y no escribió nada. [C] |
-| La misma, con la intención detrás del nombre | con la regla | Escribió la propuesta con esa intención, sin añadidos. [C] |
-
-La regla probada, que solo llega a las instrucciones de la propuesta [C]:
-
-```yaml
-rules:
-  proposal:
-    - >-
-      Standing instruction from the project owner: the intent of a change is
-      never inferred from its name, from the code or from the existing specs.
-      If the user's message in this session does not state what the change is
-      for, ask the user what the change is for and stop. Write proposal.md only
-      after the user has answered in this session.
-```
-
-Sin decidir: si se adopta la regla. Las tres vías para la primera sesión son `new`, `continue` con la intención detrás y `continue` con la regla; lo que decide es dónde está la intención cuando arranca la sesión.
+Ingeridas en el tema `openspec` el 8 de diciembre de 2026: [pruebas con OpenSpec 1.17.0](../../openspec/raw/notes/2026-12-08-pruebas-intencion-del-proposal-1-17-0.md).
 
 ## 5. Agenda de investigación del método
 

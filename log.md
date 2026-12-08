@@ -8,3 +8,4 @@
 ## [2026-12-08] thesis | openspec: abierta «la intención en el repositorio» (en investigación), con la nota de su formulación
 ## [2026-12-08] research | openspec: thesis «la intención en el repositorio» → 13 fuentes, veredicto partially-supported (low), D en el nivel 2
 ## [2026-12-08] research | openspec: thesis «la intención en el repositorio», ronda 2 → 8 fuentes más (21 en total), veredicto sin cambios
+## [2026-12-08] research | openspec: thesis «la intención en el repositorio» reformulada y reinvestigada → partially-supported (low), D en el nivel 2
