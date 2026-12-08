@@ -12,8 +12,8 @@ Last updated: 2026-12-08
 
 ## Statistics
 
-- Sources: 45 raw documents
-- Articles: 1 compiled wiki article (1 thesis)
+- Sources: 67 raw documents
+- Articles: 2 compiled wiki articles (2 theses)
 - Inventory records: 0 tracked items
 - Datasets: 0 manifests
 - Outputs: 0 generated artifacts
@@ -35,3 +35,4 @@ Last updated: 2026-12-08
 - 2026-12-08: Abierta la thesis [la intención en el repositorio](wiki/theses/intencion-en-el-repositorio.md), con su [formulación inicial](raw/notes/2026-12-08-formulacion-intencion-en-el-repositorio.md) y la [reserva sobre D](raw/notes/2026-12-08-enunciado-global-y-reserva-sobre-d.md).
 - 2026-12-08: La thesis se reorienta a por qué guardar los planes revisados ([ajuste del enunciado central](raw/notes/2026-12-08-ajuste-enunciado-central.md)) y se investiga: parcialmente apoyada, con confianza media en el núcleo. Incluye la premisa comprobada en OpenSpec 1.17.0 y 2.3.0 y una [prueba con qwen3.8-27b](raw/notes/2026-12-08-prueba-qwen3-8-27b-camino-al-plan.md).
 - 2026-12-08: Añadida a la thesis la afirmación de fiabilidad (lo deliberado tomado por accidental y lo alucinado tomado por deliberado), con [pruebas con qwen3.8-27b y claude-sonnet-5-5](raw/notes/2026-12-08-pruebas-plan-como-referencia.md).
+- 2026-12-08: Investigada la thesis [código de alguien y código de «algo»](wiki/theses/codigo-de-alguien.md), que contrasta un argumento ya presentado en público ([diapositivas](raw/articles/2026-12-08-hiebra-curso-openspec-codigo-de-alguien.md), [formulación](raw/notes/2026-12-08-formulacion-codigo-de-alguien.md)): parcialmente apoyada, con confianza baja. Una frase se mantiene con matiz, cuatro se matizan y una se retira; 19 fuentes nuevas y una [sonda propia](raw/notes/2026-12-08-sonda-por-que-esta-esta-linea.md) con qwen3.8-27b y claude-sonnet-5-5.
