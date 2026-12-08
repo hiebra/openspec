@@ -8,3 +8,4 @@ Last updated: 2026-12-08
 
 | File | Summary | Tags | Updated |
 |------|---------|------|---------|
+| [Thesis: un agente de programación rinde mejor con un único objetivo por sesión](un-objetivo-por-sesion.md) | Si enfocar cada sesión de un agente de programación en un único objetivo, con solo el contexto que necesita, da mejor resultado que acumular varios objetivos en una sesión. Dos mecanismos separados: degradación por longitud del contexto e interferencia entre objetivos. En investigación, sin evidencia recogida todavía. | thesis, focused-context, context-rot, sessions, coding-agents | 2026-12-08 |

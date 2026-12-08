@@ -12,8 +12,8 @@ Last updated: 2026-12-08
 
 ## Statistics
 
-- Sources: 0 raw documents
-- Articles: 0 compiled wiki articles
+- Sources: 1 raw document
+- Articles: 1 compiled wiki article (1 thesis)
 - Inventory records: 0 tracked items
 - Datasets: 0 manifests
 - Outputs: 0 generated artifacts
@@ -32,3 +32,4 @@ Last updated: 2026-12-08
 ## Recent Changes
 
 - 2026-12-08: Tema creado.
+- 2026-12-08: Abierta la thesis [un objetivo por sesión](wiki/theses/un-objetivo-por-sesion.md), con la [formulación acordada](raw/notes/2026-12-08-hipotesis-contexto-enfocado.md). En investigación, sin evidencia todavía.

@@ -8,3 +8,4 @@ Last updated: 2026-12-08
 
 | File | Summary | Tags | Updated |
 |------|---------|------|---------|
+| [La hipótesis del contexto enfocado: formulación acordada (2026-12-08)](2026-12-08-hipotesis-contexto-enfocado.md) | Cómo se formuló el 8 de diciembre de 2026 la primera afirmación del método de sesiones enfocadas: el objetivo no es ahorrar contexto sino enfocarlo en un único objetivo por sesión; la hipótesis, sin comprobar, es que así se evitan la degradación por longitud del contexto y la dispersión por objetivos mezclados. Incluye la afirmación acordada, los dos mecanismos, qué la refutaría y qué queda fuera. | focused-context, hypothesis, context-rot, sessions, method | 2026-12-08 |

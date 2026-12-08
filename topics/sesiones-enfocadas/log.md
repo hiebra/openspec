@@ -1,3 +1,7 @@
 # Wiki Activity Log
 
 ## [2026-12-08] init | Tema sesiones-enfocadas («Sesiones enfocadas»)
+
+## [2026-12-08] lint | local command: 0 critical, 0 warnings, 0 suggestions, 2 auto-fixed
+## [2026-12-08] ingest | La hipótesis del contexto enfocado: formulación acordada (raw/notes/2026-12-08-hipotesis-contexto-enfocado.md)
+## [2026-12-08] thesis | un-objetivo-por-sesion abierta: en investigación, sin evidencia todavía
