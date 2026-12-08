@@ -14,17 +14,18 @@ tags: [thesis, intent, planning-artifacts, coding-agents, openspec]
 summary: "Si la intención que hay detrás del código generado por un agente solo se conserva cuando queda escrita en un plan acordado, revisado por la persona y guardado en el mismo repositorio que el código, y si por eso importa mucho más que con código humano. Cuatro afirmaciones encadenadas (A–D), cada una con sus criterios de refutación. OpenSpec es el ejemplo. En investigación, sin evidencia recogida todavía."
 sources:
   - raw/notes/2026-12-08-formulacion-intencion-en-el-repositorio.md
+  - raw/notes/2026-12-08-enunciado-global-y-reserva-sobre-d.md
 ---
 
 # Thesis: la intención del código de un agente solo se conserva registrada, revisada y guardada en el mismo repositorio
 
-> Formulación acordada con la persona el 8 de diciembre de 2026, afirmación por afirmación: [nota de la sesión](../../raw/notes/2026-12-08-formulacion-intencion-en-el-repositorio.md). La nota recoge también el diseño reducido de la investigación. OpenSpec es la herramienta de ejemplo. En investigación: todavía no hay evidencia recogida.
+> Formulación acordada con la persona el 8 de diciembre de 2026, afirmación por afirmación: [nota de la sesión](../../raw/notes/2026-12-08-formulacion-intencion-en-el-repositorio.md). La nota recoge también el diseño reducido de la investigación. El visto bueno al enunciado global y la reserva de la persona sobre D están en una [segunda nota](../../raw/notes/2026-12-08-enunciado-global-y-reserva-sobre-d.md). OpenSpec es la herramienta de ejemplo. En investigación: todavía no hay evidencia recogida.
 
 ## Core Claim
 
 La intención que hay detrás del código generado por un agente no se puede reconstruir a partir del código. Solo se puede contar con la que quedó escrita en la planificación acordada con la persona, revisada por ella y guardada en el mismo repositorio que el código. Por eso registrarla, revisarla y guardarla ahí es mucho más importante con código de agente que con código humano.
 
-Este enunciado global lo redactó el agente a partir de las cuatro afirmaciones; está pendiente del visto bueno de la persona. Las cuatro afirmaciones sí están acordadas, en lectura práctica: dicen con qué se puede contar, no qué es posible.
+Este enunciado global lo redactó el agente a partir de las cuatro afirmaciones y la persona lo aprobó. Las cuatro afirmaciones están acordadas en lectura práctica: dicen con qué se puede contar, no qué es posible.
 
 ### A. El código de agente no permite suponer un motivo
 
@@ -105,6 +106,7 @@ Fuera de esta thesis:
 
 ## Nuances & Caveats
 
+- **D se gradúa, no se aprueba o suspende.** La persona duda de que haga falta ser tan tajante con que la intención tenga que estar en el repositorio. D se mantiene como se acordó, y la investigación dice cuál de tres niveles sostiene la evidencia: el repositorio es el único sitio con el que se puede contar; es el más fiable, pero otros también sirven en ciertas condiciones; o es uno de varios equivalentes. Si sale el segundo o el tercero, D y el enunciado global se reescriben después. Que D salga debilitada no arrastra a A, B ni C.
 - **Dos salvedades que no refutan.** Que en la práctica los planes se acepten sin revisar, y que lo guardado en el repositorio no lo consulte nadie. La thesis dice justo que un plan sin revisar no cuenta; si la revisión real o la consulta resultan raras, es un dato sobre la práctica que el veredicto debe recoger.
 - **Lo que se argumenta y no se mide.** Que del código de un agente «nadie responde», y el «mucho más» de C, que es una diferencia de clase y no un factor.
 - **C es sobre todo una deducción de A y B.** Su contenido propio son sus tres criterios.

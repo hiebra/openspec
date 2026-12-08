@@ -12,7 +12,7 @@ Last updated: 2026-12-08
 
 ## Statistics
 
-- Sources: 1 raw document
+- Sources: 2 raw documents
 - Articles: 1 compiled wiki article (1 thesis)
 - Inventory records: 0 tracked items
 - Datasets: 0 manifests
@@ -33,3 +33,4 @@ Last updated: 2026-12-08
 
 - 2026-12-08: Tema creado.
 - 2026-12-08: Abierta la thesis [la intención en el repositorio](wiki/theses/intencion-en-el-repositorio.md), con la [formulación acordada](raw/notes/2026-12-08-formulacion-intencion-en-el-repositorio.md). En investigación, sin evidencia todavía.
+- 2026-12-08: Aprobado el enunciado global de la thesis y anotada la [reserva sobre D](raw/notes/2026-12-08-enunciado-global-y-reserva-sobre-d.md): la investigación la gradúa en tres niveles.
