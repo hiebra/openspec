@@ -12,12 +12,12 @@ Last updated: 2026-12-08
 
 ## Statistics
 
-- Sources: 1 raw document
+- Sources: 54 raw documents
 - Articles: 1 compiled wiki article (1 thesis)
 - Inventory records: 0 tracked items
 - Datasets: 0 manifests
 - Outputs: 0 generated artifacts
-- Last compiled: never
+- Last compiled: 2026-12-08
 - Last lint: 2026-12-08
 
 ## Quick Navigation
@@ -33,3 +33,4 @@ Last updated: 2026-12-08
 
 - 2026-12-08: Tema creado.
 - 2026-12-08: Abierta la thesis [un objetivo por sesión](wiki/theses/un-objetivo-por-sesion.md), con la [formulación acordada](raw/notes/2026-12-08-hipotesis-contexto-enfocado.md). En investigación, sin evidencia todavía.
+- 2026-12-08: Research en modo thesis sobre [un objetivo por sesión](wiki/theses/un-objetivo-por-sesion.md): 53 fuentes primarias, leídas dos veces y con las citas comprobadas contra los originales. Veredicto: **parcialmente apoyada**, confianza media. Pendiente: compilar los artículos del tema. Lo decidido en la sesión que aún no tiene tema está en [la bandeja de entrada](inbox/2026-12-08-cosecha-de-la-sesion.md).

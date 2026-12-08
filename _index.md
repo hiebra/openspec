@@ -13,7 +13,7 @@ inside `topics/<slug>/`, registered in [wikis.json](wikis.json).
 
 | Wiki | Description | Sources | Articles | Last Updated |
 |------|-------------|---------|----------|--------------|
-| [Sesiones enfocadas](topics/sesiones-enfocadas/_index.md) | El método de trabajar con agentes por sesiones: un objetivo por sesión con el contexto justo, revisión gradual y cosecha del conocimiento para poder desechar la sesión | 1 | 1 | 2026-12-08 |
+| [Sesiones enfocadas](topics/sesiones-enfocadas/_index.md) | El método de trabajar con agentes por sesiones: un objetivo por sesión con el contexto justo, revisión gradual y cosecha del conocimiento para poder desechar la sesión | 54 | 1 | 2026-12-08 |
 
 ## Recent Activity
 

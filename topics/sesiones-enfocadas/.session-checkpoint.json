@@ -1,0 +1,21 @@
+{
+ "session_id": "2026-12-08-154618",
+ "command": "research",
+ "mode": "thesis",
+ "thesis": "un-objetivo-por-sesion",
+ "status": "completed",
+ "updated": "2026-12-08T16:32:45Z",
+ "rounds_completed": 1,
+ "sources_ingested": 53,
+ "verdict": "partially-supported",
+ "confidence": "medium",
+ "artifacts": [
+  "wiki/theses/un-objetivo-por-sesion.md",
+  "inbox/2026-12-08-cosecha-de-la-sesion.md"
+ ],
+ "next": [
+  "compilar los artículos del tema desde raw/",
+  "research: revisión gradual",
+  "research: cosecha y sesión desechable"
+ ]
+}
