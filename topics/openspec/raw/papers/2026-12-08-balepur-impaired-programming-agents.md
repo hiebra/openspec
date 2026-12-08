@@ -44,7 +44,7 @@ summary: "Estudio entre sujetos con 54 estudiantes de informática que hacen una
 
 ## Límites
 
-- De los autores (sección 8): estudiantes y una sola tarea de web; interfaz propia con menos personalización que las herramientas reales; preguntas y corrección generadas por LLM, revisadas a mano pero con posibles errores; muestra moderada (n = 27 por grupo), por lo que los análisis de interacción son exploratorios.
+- De los autores (sección 8): estudiantes y tareas de web; interfaz propia con menos personalización que las herramientas reales; preguntas y corrección generadas por LLM, revisadas a mano pero con posibles errores. En la sección 5: muestra moderada (n = 27 en el grupo del agente), por lo que los análisis de las formas de interacción son exploratorios.
 - Míos: el grupo de control no escribe «sin IA», sino con un chatbot restringido; la comprensión se mide al momento, no semanas después, que es cuando se pregunta al autor en la práctica; «propósito» es qué hace el código, no su porqué; GPT-4.1 y Aider sin versión indicada, sin modo de planificación ni plan escrito. No compara con código ajeno.
 
 ## Credibilidad
