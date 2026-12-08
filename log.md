@@ -4,3 +4,5 @@
 ## [2026-12-08] init | Tema sesiones-enfocadas («Sesiones enfocadas»)
 ## [2026-12-08] thesis | sesiones-enfocadas: abierta «un objetivo por sesión» (en investigación), con la nota de su formulación
 ## [2026-12-08] research | sesiones-enfocadas: thesis «un objetivo por sesión» → 53 fuentes, veredicto partially-supported (medium); artículos sin compilar
+## [2026-12-08] init | Tema openspec («OpenSpec»)
+## [2026-12-08] thesis | openspec: abierta «la intención en el repositorio» (en investigación), con la nota de su formulación

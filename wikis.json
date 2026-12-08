@@ -2,7 +2,8 @@
   "default": "<HUB>",
   "wikis": {
     "hub": {"path": "<HUB>", "description": "llm-wiki hub: general knowledge, reusable across projects"},
-    "sesiones-enfocadas": {"path": "topics/sesiones-enfocadas", "description": "El método de trabajar con agentes por sesiones: un objetivo por sesión con el contexto justo, revisión gradual y cosecha del conocimiento para poder desechar la sesión", "status": "active"}
+    "sesiones-enfocadas": {"path": "topics/sesiones-enfocadas", "description": "El método de trabajar con agentes por sesiones: un objetivo por sesión con el contexto justo, revisión gradual y cosecha del conocimiento para poder desechar la sesión", "status": "active"},
+    "openspec": {"path": "topics/openspec", "description": "El producto OpenSpec: ciclo de vida de un cambio, skills, versiones y lo comprobado de su CLI, más las razones de su diseño formuladas como theses", "status": "active"}
   },
   "local_wikis": []
 }
