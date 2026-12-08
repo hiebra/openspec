@@ -12,3 +12,7 @@
 ## [2026-12-08] ingest | Premisa en OpenSpec 1.17.0 y 2.3.0: del código al proposal por el historial de git (raw/notes/2026-12-08-premisa-historial-git-openspec.md)
 ## [2026-12-08] retract | Turpin et al. y Chatlatanagulchai et al.: dejan de aportar a la thesis reformulada (superada por Chen et al.; mantenimiento de ficheros de contexto)
 ## [2026-12-08] research | thesis «la intención en el repositorio», reformulada: ficha rehecha; 25 fuentes reutilizadas o nuevas (6 nuevas de 2 agentes Opus de esfuerzo alto, sobre el historial de git y la revisión del why frente al what), veredicto partially-supported (low), D en el nivel 2
+## [2026-12-08] ingest | Reorientación hacia el daño de enterrar el plan (raw/notes/2026-12-08-reorientacion-enterrar-el-plan.md)
+## [2026-12-08] ingest | Ajuste del enunciado central (raw/notes/2026-12-08-ajuste-enunciado-central.md)
+## [2026-12-08] ingest | Prueba con qwen3.8-27b del camino al plan por el historial de git (raw/notes/2026-12-08-prueba-qwen3-8-27b-camino-al-plan.md)
+## [2026-12-08] research | thesis «la intención en el repositorio», enunciado central ajustado: ficha rehecha; 7 fuentes nuevas (Abubakar et al. por el coordinador; 6 de 2 agentes Opus de esfuerzo alto, sobre largo plazo y volumen y sobre modelos abiertos de unos 27B) y prueba propia con qwen3.8-27b; veredicto partially-supported (medium en el núcleo, low en el resto); el coste de mantenimiento medido no se sostiene como argumento

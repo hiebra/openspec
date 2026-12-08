@@ -12,7 +12,7 @@ Last updated: 2026-12-08
 
 ## Statistics
 
-- Sources: 30 raw documents
+- Sources: 40 raw documents
 - Articles: 1 compiled wiki article (1 thesis)
 - Inventory records: 0 tracked items
 - Datasets: 0 manifests
@@ -33,4 +33,4 @@ Last updated: 2026-12-08
 
 - 2026-12-08: Tema creado.
 - 2026-12-08: Abierta la thesis [la intención en el repositorio](wiki/theses/intencion-en-el-repositorio.md), con su [formulación inicial](raw/notes/2026-12-08-formulacion-intencion-en-el-repositorio.md) y la [reserva sobre D](raw/notes/2026-12-08-enunciado-global-y-reserva-sobre-d.md).
-- 2026-12-08: La thesis se [reformula](raw/notes/2026-12-08-reformulacion-momento-de-modificar.md) en torno a quien modifica el código meses después de archivar el cambio, y se investiga: parcialmente apoyada, con confianza baja; D en el nivel 2 (el agente llega al proposal por el historial de git con una instrucción explícita).
+- 2026-12-08: La thesis se reorienta a por qué guardar los planes revisados ([ajuste del enunciado central](raw/notes/2026-12-08-ajuste-enunciado-central.md)) y se investiga: parcialmente apoyada, con confianza media en el núcleo. Incluye la premisa comprobada en OpenSpec 1.17.0 y 2.3.0 y una [prueba con qwen3.8-27b](raw/notes/2026-12-08-prueba-qwen3-8-27b-camino-al-plan.md).
