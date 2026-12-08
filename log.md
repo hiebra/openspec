@@ -6,3 +6,4 @@
 ## [2026-12-08] research | sesiones-enfocadas: thesis «un objetivo por sesión» → 53 fuentes, veredicto partially-supported (medium); artículos sin compilar
 ## [2026-12-08] init | Tema openspec («OpenSpec»)
 ## [2026-12-08] thesis | openspec: abierta «la intención en el repositorio» (en investigación), con la nota de su formulación
+## [2026-12-08] research | openspec: thesis «la intención en el repositorio» → 13 fuentes, veredicto partially-supported (low), D en el nivel 2
