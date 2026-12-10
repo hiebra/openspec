@@ -17,6 +17,7 @@ sources:
   - raw/notes/2026-12-08-sonda-por-que-esta-esta-linea.md
   - raw/notes/2026-12-08-pruebas-plan-como-referencia.md
   - raw/notes/2026-12-10-relevo-codigo-de-alguien.md
+  - raw/data/2026-12-08-sonda-por-que-esta-esta-linea-datos.md
   - raw/articles/2026-12-08-hiebra-curso-openspec-codigo-de-alguien.md
   - raw/papers/2026-12-08-abubakar-agent-plans-oss.md
   - raw/papers/2026-12-08-alsafwan-decomposing-rationale-commits.md
@@ -359,7 +360,7 @@ La diapositiva dice «El código es la documentación, porque se puede saber por
 - **El código humano de hoy también se escribe con IA.** Entre «de alguien» y «de algo» hay una escala, que depende de cuánto revisó la persona (Borg et al.; Huang et al.).
 - **El olvido no se usa como argumento.** [Krüger et al.](../../raw/papers/2026-12-08-kruger-do-you-remember-source-code.md) mide memoria, no intención: que un autor olvide no implica que no la hubiera. Tampoco se usa el coste de mantenimiento medido.
 - **Evidencia reciente y sin revisar.** Huang et al. (2025), Tian et al. (2026), Balepur et al., Patel et al., Sun et al. y Kang et al. son preprints; Lindsey es un informe de empresa. Los resultados sobre modelos caducan pronto.
-- **Las pruebas propias son indicios.** Fichero de juguete, diez ejecuciones por celda, un juez que es uno de los dos modelos y ninguna persona.
+- **Las pruebas propias son indicios.** Fichero de juguete, diez ejecuciones por celda, un juez que es uno de los dos modelos y ninguna persona. Las 240 respuestas de la sonda, con su clasificación y los guiones, están guardadas para auditarlas ([datos de la sonda](../../raw/data/2026-12-08-sonda-por-que-esta-esta-linea-datos.md)); las de las pruebas anteriores no se guardaron.
 - **El bug crítico no está estudiado.** Ningún estudio mide a quien mantiene bajo la presión de una incidencia, ni con código de agente ni comparándolo con código humano huérfano. El testimonio más cercano (Robillard, soporte de fin de semana) es sobre código humano.
 - **Dos de los estudios clásicos son de 2007.** Ko et al. y LaToza et al. describen equipos y herramientas de entonces; no hay una repetición reciente de ninguno de los dos.
 
