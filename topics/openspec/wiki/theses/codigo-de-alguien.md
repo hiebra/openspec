@@ -3,7 +3,7 @@ title: "Thesis: código de alguien y código de «algo»: en qué se diferencia,
 type: thesis
 status: completed
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-10
 verdict: partially-supported
 confidence: low
 volatility: hot
@@ -16,6 +16,7 @@ sources:
   - raw/notes/2026-12-08-formulacion-codigo-de-alguien.md
   - raw/notes/2026-12-08-sonda-por-que-esta-esta-linea.md
   - raw/notes/2026-12-08-pruebas-plan-como-referencia.md
+  - raw/notes/2026-12-10-relevo-codigo-de-alguien.md
   - raw/articles/2026-12-08-hiebra-curso-openspec-codigo-de-alguien.md
   - raw/papers/2026-12-08-abubakar-agent-plans-oss.md
   - raw/papers/2026-12-08-alsafwan-decomposing-rationale-commits.md
@@ -52,7 +53,7 @@ sources:
 
 # Thesis: código de alguien y código de «algo»: en qué se diferencia, para quien lo mantiene, el código de agente del código humano huérfano
 
-> Encargo del 8 de diciembre de 2026 ([formulación acordada](../../raw/notes/2026-12-08-formulacion-codigo-de-alguien.md)). Contrasta un argumento ya presentado en público ([diapositivas](../../raw/articles/2026-12-08-hiebra-curso-openspec-codigo-de-alguien.md)) para decidir si se sostiene, se matiza o se rectifica. No es un alegato: los criterios de refutación de esta ficha se escribieron antes de lanzar las búsquedas. Thesis hermana: [la intención en el repositorio](intencion-en-el-repositorio.md), de la que se reutilizan fuentes sin volver a ingerirlas.
+> Encargo del 8 de diciembre de 2026 ([formulación acordada](../../raw/notes/2026-12-08-formulacion-codigo-de-alguien.md)). Contrasta un argumento ya presentado en público ([diapositivas](../../raw/articles/2026-12-08-hiebra-curso-openspec-codigo-de-alguien.md)) para decidir si se sostiene, se matiza o se rectifica. No es un alegato: los criterios de refutación de esta ficha se escribieron antes de lanzar las búsquedas. Thesis hermana: [la intención en el repositorio](intencion-en-el-repositorio.md), de la que se reutilizan fuentes sin volver a ingerirlas. Lo que queda por hacer con las diapositivas y con el hub está en la [nota de relevo](../../raw/notes/2026-12-10-relevo-codigo-de-alguien.md).
 
 ## Público
 
