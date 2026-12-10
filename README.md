@@ -30,9 +30,12 @@ on. The structure, detection and synchronization rules are in
 3. Optional: translate or adapt the texts (`*.md`), not the code; see
    [Updates](#updates).
 
-[CLAUDE.md](CLAUDE.md) gives the agent explicit, standing permission to push
-the hub directly to `main`, so that knowledge is not lost when the container
-goes away. Remove that section if you do not want it.
+[CLAUDE.md](CLAUDE.md) tells the agent to put every change to the hub in a
+branch and a pull request against `main`: from Claude in the cloud, pull
+requests are the only way to keep the hub up to date, and what is not pushed
+is lost when the container goes away. Merging is your decision. At the start
+of a session the agent reads the open pull requests, whose work is not yet in
+`main`.
 
 ## How to work
 

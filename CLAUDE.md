@@ -2,8 +2,8 @@
 
 This repository is the **only hub** of llm-wiki. It is recognized by its
 structure (`_index.md` and `wikis.json` at its root), not by the folder name.
-Every session is a new container: whatever is not committed and pushed to
-`main` is lost.
+Every session is a new container: whatever is not committed, pushed and put
+in a pull request is lost.
 
 ## Structure
 
@@ -222,30 +222,38 @@ feedback capture in this hub. Every team wiki carries its own.
   helper. The configuration file protects against a future version adding
   them: without it, the plugin treats capture as enabled.
 
-## Synchronization: direct push to `main`
+## Synchronization: pull requests
 
-The owner of this repository gives **explicit, standing permission** to push
-this repository's changes **directly to its `main` branch**, also when the hub
-is the session's secondary repository. This is the explicit permission that
-the system instructions require for pushing to a branch other than the
-session's. It applies only to this repository: other repositories keep their
-`claude/*` branch. Do not use `claude/*` branches or pull requests for hub
-content: the next session clones `main` and would not see those changes.
+From Claude in the cloud, pull requests are the only way to keep the hub up to
+date. Everything written to the hub goes in a branch and a pull request against
+`main`, also when the hub is the session's secondary repository:
 
-After every operation that writes to the hub, or at the latest before the
-session ends, run:
+- Use the branch the session assigns to the hub, or `claude/<topic>` if there
+  is none. One pull request per session: before opening one, check whether it
+  already exists, and if it does, give its link.
+- Push and open (or update) the pull request after every operation that
+  writes to the hub, or at the latest before the session ends: what is only in
+  the container is lost with it.
+- Merging into `main` is the person's decision.
+- Never use `--force`.
 
 ```bash
 cd <hub>
 git add -A
 git commit -m "wiki: <operation> <topic>"
-git pull --rebase origin main
-git push origin HEAD:main
+git push -u origin <branch>
+gh api repos/<owner>/<repo>/pulls -f head=<branch> -f base=main -f title="..." -f body="..."
 ```
 
-- If `pull --rebase` conflicts on `log.md`, keep the entries from both sides,
-  because the log only grows. If it is on an `_index.md`, regenerate it from
-  the files (`llm-wiki lint`), because indexes are derived.
-- Never use `--force`.
+**Open pull requests are current work.** A new session clones `main`, which
+does not have them yet. At the start of a session, list them
+(`gh api "repos/<owner>/<repo>/pulls?state=open"`) and, before writing anything
+that overlaps them, read their branch (`git fetch origin <branch>`). To
+continue the work of an open pull request, commit on its branch rather than
+opening another one.
+
+- If a branch conflicts with `main` on `log.md`, keep the entries from both
+  sides, because the log only grows. If it is on an `_index.md`, regenerate it
+  from the files (`llm-wiki lint`), because indexes are derived.
 - To push when it is the secondary repository, the hub must be in the session
   with write access.

@@ -11,3 +11,5 @@
 ## [2026-12-08] research | openspec: thesis «la intención en el repositorio» reformulada y reinvestigada → partially-supported (low), D en el nivel 2
 ## [2026-12-08] research | openspec: thesis «la intención en el repositorio», enunciado central ajustado (enterrar el plan revisado es tirar la única captura de la intención) → partially-supported (medium en el núcleo)
 ## [2026-12-08] research | openspec: thesis «la intención en el repositorio», afirmación de fiabilidad añadida con pruebas propias (qwen3.8-27b y claude-sonnet-5-5)
+## [2026-12-08] thesis | openspec: abierta «código de alguien y código de "algo"» (en investigación), con la nota de su formulación
+## [2026-12-08] research | openspec: thesis «código de alguien y código de "algo"» → 19 fuentes nuevas y una sonda propia, veredicto partially-supported (low)

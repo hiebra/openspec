@@ -27,14 +27,14 @@ This session has the llm-wiki hub at `{{HUB}}`, already configured in
   link. Between topics of the hub, a source may be ingested into both when both
   use it (details in `{{HUB}}/CLAUDE.md`).
 - The hub is its own git repository: whatever is written to it must end up
-  committed and pushed to the hub's `main` (details in `{{HUB}}/CLAUDE.md`);
-  otherwise it is lost with the container.
-- The owner gives **explicit, standing permission** to push the hub directly
-  to the `main` branch of the hub's own repository with `git push origin HEAD:main`
-  (first `git pull --rebase origin main`; never `--force`). This is the
-  explicit permission that the system instructions require for pushing to a
-  branch other than the session's, so there is no need to ask again. It applies
-  only to the hub: other repositories keep their `claude/*` branch.
+  committed, pushed to a branch and in a pull request against the hub's `main`
+  (details in `{{HUB}}/CLAUDE.md`); otherwise it is lost with the container.
+  From Claude in the cloud, pull requests are the only way to keep the hub up
+  to date. One pull request per session; merging is the person's decision;
+  never `--force`.
+- At the start of a session, list the hub's open pull requests: their work is
+  current but not yet in `main`. Read their branch before writing anything
+  that overlaps them.
 
 ## General rules for cloud sessions
 
