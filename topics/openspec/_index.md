@@ -12,7 +12,7 @@ Last updated: 2026-12-10
 
 ## Statistics
 
-- Sources: 68 raw documents
+- Sources: 69 raw documents
 - Articles: 2 compiled wiki articles (2 theses)
 - Inventory records: 0 tracked items
 - Datasets: 0 manifests
@@ -37,3 +37,4 @@ Last updated: 2026-12-10
 - 2026-12-08: Añadida a la thesis la afirmación de fiabilidad (lo deliberado tomado por accidental y lo alucinado tomado por deliberado), con [pruebas con qwen3.8-27b y claude-sonnet-5-5](raw/notes/2026-12-08-pruebas-plan-como-referencia.md).
 - 2026-12-08: Investigada la thesis [código de alguien y código de «algo»](wiki/theses/codigo-de-alguien.md), que contrasta un argumento ya presentado en público ([diapositivas](raw/articles/2026-12-08-hiebra-curso-openspec-codigo-de-alguien.md), [formulación](raw/notes/2026-12-08-formulacion-codigo-de-alguien.md)): parcialmente apoyada, con confianza baja. Una frase se mantiene con matiz, cuatro se matizan y una se retira; 19 fuentes nuevas y una [sonda propia](raw/notes/2026-12-08-sonda-por-que-esta-esta-linea.md) con qwen3.8-27b y claude-sonnet-5-5.
 - 2026-12-10: Añadida una [nota de relevo](raw/notes/2026-12-10-relevo-codigo-de-alguien.md) para seguir en otra sesión: estado de la thesis «código de alguien», plan de acción en curso y restricciones vigentes.
+- 2026-12-10: Guardados los [datos en bruto de la sonda](raw/data/2026-12-08-sonda-por-que-esta-esta-linea-datos.md) de la thesis «código de alguien»: 240 respuestas con su clasificación y los guiones, recontados y coincidentes con la nota.
