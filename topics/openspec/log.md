@@ -25,3 +25,4 @@
 ## [2026-12-10] ingest | Relevo de sesión: thesis «código de alguien» investigada y plan de acción en curso (raw/notes/2026-12-10-relevo-codigo-de-alguien.md)
 ## [2026-12-10] ingest | Sonda «por qué está esta línea»: respuestas en bruto, clasificación y guiones (raw/data/2026-12-08-sonda-por-que-esta-esta-linea-datos.md)
 ## [2026-12-11] ingest | Relevo de sesión: diapositivas 6 a 9 corregidas por la thesis «código de alguien» (raw/notes/2026-12-11-relevo-codigo-de-alguien.md)
+## [2026-12-11] ingest | Relevo de sesión: diapositivas 9 a 15, apéndice y entregables del curso corregidos (raw/notes/2026-12-11-relevo-diapositivas-9-a-15.md)
