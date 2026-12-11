@@ -18,6 +18,7 @@ sources:
   - raw/notes/2026-12-08-pruebas-plan-como-referencia.md
   - raw/notes/2026-12-10-relevo-codigo-de-alguien.md
   - raw/notes/2026-12-11-relevo-codigo-de-alguien.md
+  - raw/notes/2026-12-11-relevo-diapositivas-9-a-15.md
   - raw/data/2026-12-08-sonda-por-que-esta-esta-linea-datos.md
   - raw/articles/2026-12-08-hiebra-curso-openspec-codigo-de-alguien.md
   - raw/papers/2026-12-08-abubakar-agent-plans-oss.md
@@ -55,7 +56,7 @@ sources:
 
 # Thesis: código de alguien y código de «algo»: en qué se diferencia, para quien lo mantiene, el código de agente del código humano huérfano
 
-> Encargo del 8 de diciembre de 2026 ([formulación acordada](../../raw/notes/2026-12-08-formulacion-codigo-de-alguien.md)). Contrasta un argumento ya presentado en público ([diapositivas](../../raw/articles/2026-12-08-hiebra-curso-openspec-codigo-de-alguien.md)) para decidir si se sostiene, se matiza o se rectifica. No es un alegato: los criterios de refutación de esta ficha se escribieron antes de lanzar las búsquedas. Thesis hermana: [la intención en el repositorio](intencion-en-el-repositorio.md), de la que se reutilizan fuentes sin volver a ingerirlas. Lo que queda por hacer con las diapositivas y con el hub está en la [nota de relevo más reciente](../../raw/notes/2026-12-11-relevo-codigo-de-alguien.md) (la [anterior](../../raw/notes/2026-12-10-relevo-codigo-de-alguien.md) se conserva).
+> Encargo del 8 de diciembre de 2026 ([formulación acordada](../../raw/notes/2026-12-08-formulacion-codigo-de-alguien.md)). Contrasta un argumento ya presentado en público ([diapositivas](../../raw/articles/2026-12-08-hiebra-curso-openspec-codigo-de-alguien.md)) para decidir si se sostiene, se matiza o se rectifica. No es un alegato: los criterios de refutación de esta ficha se escribieron antes de lanzar las búsquedas. Thesis hermana: [la intención en el repositorio](intencion-en-el-repositorio.md), de la que se reutilizan fuentes sin volver a ingerirlas. Lo que queda por hacer con las diapositivas y con el hub está en la [nota de relevo más reciente](../../raw/notes/2026-12-11-relevo-diapositivas-9-a-15.md) (las anteriores, del [11](../../raw/notes/2026-12-11-relevo-codigo-de-alguien.md) y del [10 de diciembre](../../raw/notes/2026-12-10-relevo-codigo-de-alguien.md), se conservan).
 
 ## Público
 

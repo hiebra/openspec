@@ -12,7 +12,7 @@ Last updated: 2026-12-11
 
 ## Statistics
 
-- Sources: 70 raw documents
+- Sources: 71 raw documents
 - Articles: 2 compiled wiki articles (2 theses)
 - Inventory records: 0 tracked items
 - Datasets: 0 manifests
@@ -38,4 +38,5 @@ Last updated: 2026-12-11
 - 2026-12-08: Investigada la thesis [código de alguien y código de «algo»](wiki/theses/codigo-de-alguien.md), que contrasta un argumento ya presentado en público ([diapositivas](raw/articles/2026-12-08-hiebra-curso-openspec-codigo-de-alguien.md), [formulación](raw/notes/2026-12-08-formulacion-codigo-de-alguien.md)): parcialmente apoyada, con confianza baja. Una frase se mantiene con matiz, cuatro se matizan y una se retira; 19 fuentes nuevas y una [sonda propia](raw/notes/2026-12-08-sonda-por-que-esta-esta-linea.md) con qwen3.8-27b y claude-sonnet-5-5.
 - 2026-12-10: Añadida una [nota de relevo](raw/notes/2026-12-10-relevo-codigo-de-alguien.md) para seguir en otra sesión: estado de la thesis «código de alguien», plan de acción en curso y restricciones vigentes.
 - 2026-12-11: Nueva [nota de relevo](raw/notes/2026-12-11-relevo-codigo-de-alguien.md): diapositivas 6 a 9 corregidas con la persona, plan de acción revisado e ideas aplazadas.
+- 2026-12-11: Segunda [nota de relevo](raw/notes/2026-12-11-relevo-diapositivas-9-a-15.md) del día: diapositivas 9 a 15, apéndice y entregables corregidos; en qué ha quedado la ficha por detrás de las diapositivas.
 - 2026-12-10: Guardados los [datos en bruto de la sonda](raw/data/2026-12-08-sonda-por-que-esta-esta-linea-datos.md) de la thesis «código de alguien»: 240 respuestas con su clasificación y los guiones, recontados y coincidentes con la nota.
